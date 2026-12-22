@@ -70,4 +70,4 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         # Zet het eerder geüploade artifact live op GitHub Pages.
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
