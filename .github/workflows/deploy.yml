@@ -33,7 +33,7 @@ jobs:
     steps:
       - name: Checkout
         # Haal de repository-inhoud op zodat de build toegang heeft tot alle bronbestanden.
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Setup Node
         # Gebruik Node.js 22 (actieve LTS) en cache npm-packages om builds sneller te maken.
