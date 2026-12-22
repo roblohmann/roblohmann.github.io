@@ -1,0 +1,26 @@
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+    open-pull-requests-limit: 5
+    groups:
+      npm-minor-patch:
+        applies-to: version-updates
+        update-types: [minor, patch]
+        exclude-patterns: ["@astrojs/language-server"]
+      npm-security:
+        applies-to: security-updates
+        patterns: ["*"]
+        exclude-patterns: ["@astrojs/language-server"]
+    # Major-versies (breaking changes) beoordeel ik handmatig.
+    ignore:
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
